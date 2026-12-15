@@ -65,7 +65,7 @@ window.LETTER_CONTENT = Object.freeze({
       'มีความสุขมากขนาดนี้',
       { text: 'น้องอรคับ', style: 'highlight' },
       { text: 'พี่ชอบหนูนะ', style: 'highlight' },
-      { text: 'ตั้งแต่นี้ไปพี่ขอดูแลหนู\n ไปตลอดได้มั้ยครับ', style: 'highlight' },
+      { text: 'ตั้งแต่นี้ไปพี่ขอดูแลหนู\n ไปตลอดได้มั้ยคับ', style: 'highlight' },
     ],
     nextHint: 'please click ♡',
   },
